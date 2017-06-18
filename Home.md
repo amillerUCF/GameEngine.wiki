@@ -6,3 +6,6 @@ Welcome to the GameEngine wiki!
 2. **IDE:**  Visual Studio 2015, 2017
 3. **std Library:**  EASTL Library
     - <https://github.com/electronicarts/EASTL>.
+
+## Notes to consider when designing game engine: ##
++ Don't use
