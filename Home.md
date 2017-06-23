@@ -9,7 +9,7 @@ Welcome to the GameEngine wiki!
 4. **Graphics API:** OpenGL
 
 ## Notes to consider when designing game engine ##
-+ Don't use . . .
++ Use Doxygen comments for API documentation. Comment parameters, functions, classes, etc.
 
 ## Topics for optimization ##
 + Pragmas vs. include guards
