@@ -6,6 +6,8 @@ Welcome to the GameEngine wiki!
 3. **STL Library:** EASTL Library
     - <https://github.com/electronicarts/EASTL>
 4. **Graphics API:** OpenGL with GLFW
+5. **Graphics library:** GLFW
+    - <https://github.com/glfw/glfw>
 
 ## Notes to consider when designing game engine ##
 + Use Doxygen comments for API documentation. Comment parameters, functions, classes, etc.
