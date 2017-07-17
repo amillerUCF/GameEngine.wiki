@@ -17,6 +17,8 @@ Welcome to the GameEngine wiki!
     - This debate is pretty stupid for the most part. "#pragma once" should be used in header files.
 + Vulkan vs. OpenGL
     - Vulkan is a lower-level API than OpenGL; therefore we can use it for further optimizations. But since it will not be completely necessary for this project, OpenGL will be the preferred API. GLFW will allow us to transfer to Vulkan in the future if we want to.
++ Automated Object Factories
+    - https://blog.noctua-software.com/object-factory-c++.html
 
 ## Helpful Links and Sources ##
 - http://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
