@@ -23,3 +23,4 @@ Welcome to the GameEngine wiki!
 ## Helpful Links and Sources ##
 - http://www.gamasutra.com/blogs/MichaelKissner/20151027/257369/Writing_a_Game_Engine_from_Scratch__Part_1_Messaging.php
 - "The C++ Programming Language 4th Edition, by Bjarne Stroustrup"
+- Atomic Game Engine: https://github.com/AtomicGameEngine/AtomicGameEngine
