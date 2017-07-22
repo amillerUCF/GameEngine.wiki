@@ -1,5 +1,7 @@
 This is the series that we will be following: https://www.youtube.com/playlist?list=PLRtjMdoYXLf4G8HcAojk9XryQyjw7hHUz
 
+# Day 0
+
 + GLFW for Rendering
 + GLEW load extensions
 + OpenGL
