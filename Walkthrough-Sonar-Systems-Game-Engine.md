@@ -14,3 +14,4 @@ Link binary with libraries:
 + OpenGL Framework
 + GLFW - Download 32 bit: http://www.glfw.org/download.html
 + GLEW - 32-bit Binary at: http://glew.sourceforge.net/
++ SDL2 - 64-bit Binary at: https://libsdl.org/download-2.0.php
